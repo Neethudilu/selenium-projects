@@ -28,7 +28,7 @@ public class LoginTest {
     password.sendKeys("SuperSecretPassword!");
     driver.findElement(By.xpath("//i[@class='fa fa-2x fa-sign-in']")).click();
     String loginmessage=driver.findElement(By.id("flash")).getText();
-    System.out.println("the login message is "+loginmessage);
+    System.out.println("the login  "+loginmessage);
        
     driver.quit();
     

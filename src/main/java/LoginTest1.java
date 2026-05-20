@@ -28,7 +28,7 @@ public class LoginTest1 {
     password.sendKeys("Password123");
     driver.findElement(By.xpath("//button[@id='submit']")).click();
     String loginmessage=driver.findElement(By.xpath("//h1[@class='post-title']")).getText();
-    System.out.println("Login message" +loginmessage);
+    System.out.println("Login message is" +loginmessage);
        
     driver.quit();
     
